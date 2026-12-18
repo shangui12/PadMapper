@@ -1,0 +1,1 @@
+<resources><string name="service_description">仅在主动开启映射时接收实体手柄输入，不读取屏幕内容，仅用无线调试激活本机键鼠。</string></resources>
